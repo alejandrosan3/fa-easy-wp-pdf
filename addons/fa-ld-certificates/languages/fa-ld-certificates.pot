@@ -1,0 +1,364 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: FA Certificates for LearnDash 1.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%s hours"
+msgstr ""
+
+msgid "A line starting with # opens a section (# Name | note). Other lines are topics; \"Label: text\" shows the label in bold. Leave empty for a one-page certificate."
+msgstr ""
+
+msgid "ATECO code"
+msgstr ""
+
+msgid "ATECO code %s"
+msgstr ""
+
+msgid "Address"
+msgstr ""
+
+msgid "Address and contacts"
+msgstr ""
+
+msgid "Annex to the certificate"
+msgstr ""
+
+msgid "Assign the protocol when a student completes the course"
+msgstr ""
+
+msgid "Automatic (from the student’s groups)"
+msgstr ""
+
+msgid "Automation"
+msgstr ""
+
+msgid "Awarded to"
+msgstr ""
+
+msgid "Certificate"
+msgstr ""
+
+msgid "Certificate (FA Certificates)"
+msgstr ""
+
+msgid "Certificate details"
+msgstr ""
+
+msgid "Certificate of attendance"
+msgstr ""
+
+msgid "Certificate protocols"
+msgstr ""
+
+msgid "Certificates are not enabled for this course."
+msgstr ""
+
+msgid "Choose image"
+msgstr ""
+
+msgid "Claim"
+msgstr ""
+
+msgid "Colours"
+msgstr ""
+
+msgid "Course"
+msgstr ""
+
+msgid "Course delivered for"
+msgstr ""
+
+msgid "Course modules"
+msgstr ""
+
+msgid "Course title on the certificate"
+msgstr ""
+
+msgid "Course…"
+msgstr ""
+
+msgid "Date of birth"
+msgstr ""
+
+msgid "Dates"
+msgstr ""
+
+msgid "Default course code"
+msgstr ""
+
+msgid "Default place of issue"
+msgstr ""
+
+msgid "Delete"
+msgstr ""
+
+msgid "Delete this protocol? The number will not be reused unless it is the last one of its series."
+msgstr ""
+
+msgid "Delivery"
+msgstr ""
+
+msgid "Digits of {NNN}"
+msgstr ""
+
+msgid "Download certificate"
+msgstr ""
+
+msgid "Duration"
+msgstr ""
+
+msgid "Edit"
+msgstr ""
+
+msgid "Employer (signature)"
+msgstr ""
+
+msgid "Export CSV"
+msgstr ""
+
+msgid "Eyebrow"
+msgstr ""
+
+msgid "FA Certificates"
+msgstr ""
+
+msgid "FA Certificates for LearnDash"
+msgstr ""
+
+msgid "FA Certificates for LearnDash needs: %s."
+msgstr ""
+
+msgid "FA Certificates settings"
+msgstr ""
+
+msgid "Final learning assessment: passed"
+msgstr ""
+
+msgid "Footer note"
+msgstr ""
+
+msgid "Format"
+msgstr ""
+
+msgid "Generate"
+msgstr ""
+
+msgid "Generate a protocol"
+msgstr ""
+
+msgid "Groups marked ✓ are the student’s groups."
+msgstr ""
+
+msgid "Issue FA certificates and protocol numbers for this course"
+msgstr ""
+
+msgid "Issued"
+msgstr ""
+
+msgid "Issued at the end of the course"
+msgstr ""
+
+msgid "Issuer"
+msgstr ""
+
+msgid "Keep this document for any inspection by the supervisory authorities."
+msgstr ""
+
+msgid "LearnDash shows its certificate link only when a LearnDash certificate is assigned to the course. You can always use the shortcode [fa_certificate_link]."
+msgstr ""
+
+msgid "Leave empty to use the course title."
+msgstr ""
+
+msgid "Legal reference"
+msgstr ""
+
+msgid "Logo"
+msgstr ""
+
+msgid "Logo for the dark panel (white)"
+msgstr ""
+
+msgid "Module"
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "No protocols yet."
+msgstr ""
+
+msgid "Note"
+msgstr ""
+
+msgid "One line per row."
+msgstr ""
+
+msgid "One line per row; the last line uses the light accent colour."
+msgstr ""
+
+msgid "One module per line: name | dates | hours | delivery. The total is calculated automatically."
+msgstr ""
+
+msgid "Organisation"
+msgstr ""
+
+msgid "Organisation for certificates"
+msgstr ""
+
+msgid "Organisation name"
+msgstr ""
+
+msgid "Organisation on certificates"
+msgstr ""
+
+msgid "Outcome"
+msgstr ""
+
+msgid "Page %1$d/%2$d"
+msgstr ""
+
+msgid "Place of birth"
+msgstr ""
+
+msgid "Place of issue"
+msgstr ""
+
+msgid "Preview certificate (sample data)"
+msgstr ""
+
+msgid "Prot. no."
+msgstr ""
+
+msgid "Prot. no. %s"
+msgstr ""
+
+msgid "Protocol"
+msgstr ""
+
+msgid "Protocol %s generated."
+msgstr ""
+
+msgid "Protocol (empty = next number)"
+msgstr ""
+
+msgid "Protocol code"
+msgstr ""
+
+msgid "Protocol deleted."
+msgstr ""
+
+msgid "Protocol numbers"
+msgstr ""
+
+msgid "Protocol saved."
+msgstr ""
+
+msgid "Protocol, name or email"
+msgstr ""
+
+msgid "Protocols"
+msgstr ""
+
+msgid "Remove"
+msgstr ""
+
+msgid "Replace the LearnDash certificate link with the FA certificate"
+msgstr ""
+
+msgid "Replaces {CODE} in the protocol format. Each code has its own numbering."
+msgstr ""
+
+msgid "Sample organisation"
+msgstr ""
+
+msgid "Save"
+msgstr ""
+
+msgid "Search"
+msgstr ""
+
+msgid "Student"
+msgstr ""
+
+msgid "Student ID, username or email"
+msgstr ""
+
+msgid "Student or course not found."
+msgstr ""
+
+msgid "Students in this group get these organisation details on their certificates."
+msgstr ""
+
+msgid "Subtitle"
+msgstr ""
+
+msgid "Syllabus"
+msgstr ""
+
+msgid "Syllabus (page 2)"
+msgstr ""
+
+msgid "Texts"
+msgstr ""
+
+msgid "The course has not been completed yet."
+msgstr ""
+
+msgid "The employer"
+msgstr ""
+
+msgid "The protocol cannot be empty."
+msgstr ""
+
+msgid "The protocol could not be saved. It may already be in use."
+msgstr ""
+
+msgid "This student already has protocol %s for this course."
+msgstr ""
+
+msgid "Title"
+msgstr ""
+
+msgid "Tokens: {YYYY} year, {YY} short year, {CODE} course code, {NNN} padded number, {N} number. Example: {YYYY}SL-{CODE}-{NNN} gives 2026SL-LAV-052. Numbering restarts for every different prefix, so with {YYYY} it restarts every year."
+msgstr ""
+
+msgid "Topics covered during the course, %s."
+msgstr ""
+
+msgid "Total duration"
+msgstr ""
+
+msgid "Training manager (signature)"
+msgstr ""
+
+msgid "Training project manager"
+msgstr ""
+
+msgid "Training · Health and safety at work"
+msgstr ""
+
+msgid "Used when the student’s organisation has no place of issue."
+msgstr ""
+
+msgid "You are not allowed to view this certificate."
+msgstr ""
+
+msgid "accent"
+msgstr ""
+
+msgid "born in"
+msgstr ""
+
+msgid "on"
+msgstr ""
+
+msgid "primary"
+msgstr ""
+
+msgid "with final learning assessment"
+msgstr ""

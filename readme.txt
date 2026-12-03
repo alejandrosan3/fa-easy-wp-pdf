@@ -2,9 +2,9 @@
 Contributors: Frantic Ape
 Tags: wp to pdf, wordpress to pdf, acrobat, pdf, post to pdf, generate pdf, mpdf, generate, convert, create, convert pdf, create pdf
 Requires at least: 5.0.0
-Tested up to: 6.3.2
+Tested up to: 6.8
 Requires PHP: 7.4
-Stable tag: 2.0.0
+Stable tag: 3.0.0
 
 WordPress to PDF made easy.
 
@@ -56,6 +56,12 @@ Font Awesome, the iconic font and CSS toolkit
 http://fortawesome.github.io/Font-Awesome/
 
 == Changelog ==
+
+= 3.0.0 =
+* **New**: public PDF engine API for add-ons: `faeasypdf_get_mpdf()`, `faeasypdf_render_pdf()` and the `faeasypdf_loaded` action.
+* **New**: bundled fonts Inter and Plus Jakarta Sans (SIL Open Font License) available as `inter` and `jakarta`.
+* **New**: mPDF temp files go to `uploads/faeasypdf-tmp` (always writable).
+* **New add-on**: FA Certificates for LearnDash (`addons/fa-ld-certificates`), certificates with protocol numbers.
 
 = 2.0.0 =
 * **Major Update**: Transitioned the plugin's Author From Dinamiko to Frantic Ape's.

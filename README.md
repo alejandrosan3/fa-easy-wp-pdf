@@ -2,6 +2,22 @@
 
 `FA EasyPDF` is a WordPress plugin designed to make PDF generation from a WordPress pag, seamless. With custom templates and optimized performance, the plugin provides a robust solution for WordPress sites that require PDF functionalities.
 
+## Add-ons
+
+- **FA Certificates for LearnDash** (`addons/fa-ld-certificates`): LearnDash certificates with progressive protocol numbers (e.g. `2026SL-LAV-052`), organisation data from LearnDash Groups, student birth data, course modules and a syllabus page. It is a separate plugin: zip the `addons/fa-ld-certificates` folder and install it next to Easy WP To PDF. See its `readme.txt`.
+
+## PDF engine API (3.0)
+
+```php
+// One call
+faeasypdf_render_pdf( $html, array( 'filename' => 'file.pdf', 'dest' => 'I', 'config' => array( 'format' => 'A4-L' ) ) );
+
+// Or get a configured mPDF instance (bundled fonts: inter, jakarta)
+$mpdf = faeasypdf_get_mpdf( array( 'format' => 'A4', 'default_font' => 'inter' ) );
+```
+
+Add-ons should hook `faeasypdf_loaded`.
+
 ## Table of Contents
 
 - [Installation (Production)](#installation-production)
