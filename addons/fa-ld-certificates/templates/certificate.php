@@ -49,7 +49,7 @@ $pages   = $program ? 2 : 1;
 	table.parts td { font-size: 9.4pt; padding: 3.2mm 3mm 3.2mm 0; border-bottom: 0.3mm solid #d5dbe4; vertical-align: top; }
 	table.parts td.name, table.parts td.hours { font-family: jakarta; color: <?php echo $primary; ?>; }
 	table.parts tr.total td { background: #f3f5f8; border-bottom: none; }
-	td.sign-line { border-bottom: 0.3mm solid <?php echo $primary; ?>; height: 14mm; }
+	td.sign-line { border-bottom: 0.3mm solid <?php echo $primary; ?>; height: 14mm; text-align: center; vertical-align: bottom; }
 	.sign-role { font-size: 5.8pt; letter-spacing: 0.9pt; text-transform: uppercase; color: #7a8799; text-align: center; padding-top: 1.5mm; }
 	.sign-name { font-weight: bold; color: <?php echo $primary; ?>; text-align: center; font-size: 8pt; }
 	.foot { font-size: 6.3pt; color: #8792a2; }
@@ -187,18 +187,15 @@ $pages   = $program ? 2 : 1;
 		<td style="vertical-align:bottom; font-size:8.6pt;">
 			<?php echo esc_html( $d['issue_place'] ? $d['issue_place'] . ', ' : '' ); ?><b><?php echo esc_html( $d['issue_date'] ); ?></b>
 		</td>
-		<td style="width:26mm; vertical-align:bottom; padding-right:4mm;">
-			<img src="data:image/svg+xml;base64,<?php echo base64_encode( '<svg xmlns="http://www.w3.org/2000/svg" width="23mm" height="23mm" viewBox="0 0 23 23"><circle cx="11.5" cy="11.5" r="11.2" fill="none" stroke="#c5ccd6" stroke-width="0.3" stroke-dasharray="1 0.8"/></svg>' ); // phpcs:ignore WordPress.PHP.DiscouragedPHPFunctions.obfuscation_base64_encode ?>" style="width:23mm; height:23mm;" />
-		</td>
 		<?php if ( $org['employer_name'] ) : ?>
-			<td style="width:56mm; vertical-align:bottom; padding-right:6mm; text-align:center;">
-				<table style="width:100%; border-collapse:collapse;"><tr><td class="sign-line">&nbsp;</td></tr></table>
+			<td style="width:62mm; vertical-align:bottom; padding-right:10mm; text-align:center;">
+				<table style="width:100%; border-collapse:collapse;"><tr><td class="sign-line"><?php if ( ! empty( $org['employer_sign'] ) ) : ?><img src="<?php echo esc_attr( $org['employer_sign'] ); ?>" style="height:13mm;" /><?php else : ?>&nbsp;<?php endif; ?></td></tr></table>
 				<div class="sign-role"><?php echo esc_html( $org['employer_role'] ); ?></div>
 				<div class="sign-name"><?php echo esc_html( $org['employer_name'] ); ?></div>
 			</td>
 		<?php endif; ?>
 		<td style="width:62mm; vertical-align:bottom; text-align:center;">
-			<table style="width:100%; border-collapse:collapse;"><tr><td class="sign-line">&nbsp;</td></tr></table>
+			<table style="width:100%; border-collapse:collapse;"><tr><td class="sign-line"><?php if ( ! empty( $d['responsible']['sign'] ) ) : ?><img src="<?php echo esc_attr( $d['responsible']['sign'] ); ?>" style="height:13mm;" /><?php else : ?>&nbsp;<?php endif; ?></td></tr></table>
 			<div class="sign-role"><?php echo esc_html( $d['responsible']['role'] ); ?></div>
 			<div class="sign-name"><?php echo esc_html( $d['responsible']['name'] ); ?></div>
 		</td>

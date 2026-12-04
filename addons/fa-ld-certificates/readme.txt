@@ -33,7 +33,7 @@ Built for training providers that must issue formal certificates (e.g. Italian h
 
 Filters: `faldc_certificate_data`, `faldc_certificate_sample_data`, `faldc_certificate_template`, `faldc_protocol_series`, `faldc_protocol_start`, `faldc_user_group_id`, `faldc_can_view_certificate`.
 Action: `faldc_protocol_assigned` (row).
-Render a sample outside WordPress: `php addons/fa-ld-certificates/tests/render-sample.php /tmp/sample.pdf logo-white.png org-logo.png`.
+Render a sample outside WordPress: `php addons/fa-ld-certificates/tests/render-sample.php /tmp/sample.pdf logo-white.png org-logo.png [our-signature.png] [org-signature.png]`.
 
 == Changelog ==
 

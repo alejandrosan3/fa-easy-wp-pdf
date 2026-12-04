@@ -362,3 +362,15 @@ msgstr ""
 
 msgid "with final learning assessment"
 msgstr ""
+
+msgid "Training manager signature (image)"
+msgstr ""
+
+msgid "Transparent PNG, printed above the signature line on every certificate."
+msgstr ""
+
+msgid "Name and caption of the second signature (e.g. \"The employer\"). Leave the name empty to print only your signature."
+msgstr ""
+
+msgid "Employer signature (image)"
+msgstr ""

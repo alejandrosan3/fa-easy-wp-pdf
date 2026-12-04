@@ -363,3 +363,15 @@ msgstr "primario"
 
 msgid "with final learning assessment"
 msgstr "con verifica finale dell’apprendimento"
+
+msgid "Training manager signature (image)"
+msgstr "Firma del responsabile (immagine)"
+
+msgid "Transparent PNG, printed above the signature line on every certificate."
+msgstr "PNG trasparente, stampato sopra la linea della firma su ogni attestato."
+
+msgid "Name and caption of the second signature (e.g. \"The employer\"). Leave the name empty to print only your signature."
+msgstr "Nome e dicitura della seconda firma (es. \"Il datore di lavoro\"). Lascia vuoto il nome per stampare solo la vostra firma."
+
+msgid "Employer signature (image)"
+msgstr "Firma del datore di lavoro (immagine)"

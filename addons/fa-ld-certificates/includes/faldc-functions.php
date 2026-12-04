@@ -28,6 +28,7 @@ function faldc_default_settings() {
 		'color_accent'         => '#2563ff',
 		'responsible_name'     => '',
 		'responsible_role'     => __( 'Training project manager', 'fa-ld-certificates' ),
+		'responsible_signature' => 0,
 		'default_place'        => '',
 		'footer_note'          => __( 'Keep this document for any inspection by the supervisory authorities.', 'fa-ld-certificates' ),
 		'heading'              => __( 'Certificate of attendance', 'fa-ld-certificates' ),
@@ -84,6 +85,7 @@ function faldc_group_settings( $group_id ) {
 		'logo'          => 0,
 		'employer_name' => '',
 		'employer_role' => __( 'The employer', 'fa-ld-certificates' ),
+		'employer_signature' => 0,
 		'place'         => '',
 	);
 	$saved = get_post_meta( $group_id, '_faldc_group', true );

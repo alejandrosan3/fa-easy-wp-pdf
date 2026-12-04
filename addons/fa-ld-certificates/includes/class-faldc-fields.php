@@ -85,7 +85,10 @@ class FALDC_Fields {
 				<td><?php self::media_field( 'faldc_group[logo]', $g['logo'] ); ?></td></tr>
 			<tr><th><label for="faldc_g_employer"><?php esc_html_e( 'Employer (signature)', 'fa-ld-certificates' ); ?></label></th>
 				<td><input type="text" class="regular-text" id="faldc_g_employer" name="faldc_group[employer_name]" value="<?php echo esc_attr( $g['employer_name'] ); ?>" placeholder="Gen. Mario Rossi">
-					<input type="text" class="regular-text" name="faldc_group[employer_role]" value="<?php echo esc_attr( $g['employer_role'] ); ?>"></td></tr>
+					<input type="text" class="regular-text" name="faldc_group[employer_role]" value="<?php echo esc_attr( $g['employer_role'] ); ?>">
+					<p class="description"><?php esc_html_e( 'Name and caption of the second signature (e.g. "The employer"). Leave the name empty to print only your signature.', 'fa-ld-certificates' ); ?></p></td></tr>
+			<tr><th><?php esc_html_e( 'Employer signature (image)', 'fa-ld-certificates' ); ?></th>
+				<td><?php self::media_field( 'faldc_group[employer_signature]', $g['employer_signature'] ); ?></td></tr>
 			<tr><th><label for="faldc_g_place"><?php esc_html_e( 'Place of issue', 'fa-ld-certificates' ); ?></label></th>
 				<td><input type="text" class="regular-text" id="faldc_g_place" name="faldc_group[place]" value="<?php echo esc_attr( $g['place'] ); ?>"></td></tr>
 		</table>
@@ -109,7 +112,8 @@ class FALDC_Fields {
 		foreach ( array( 'name', 'address', 'ateco', 'employer_name', 'employer_role', 'place' ) as $key ) {
 			$data[ $key ] = isset( $in[ $key ] ) ? sanitize_text_field( $in[ $key ] ) : '';
 		}
-		$data['logo'] = isset( $in['logo'] ) ? absint( $in['logo'] ) : 0;
+		$data['logo']               = isset( $in['logo'] ) ? absint( $in['logo'] ) : 0;
+		$data['employer_signature'] = isset( $in['employer_signature'] ) ? absint( $in['employer_signature'] ) : 0;
 		update_post_meta( $post_id, '_faldc_group', $data );
 	}
 

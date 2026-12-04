@@ -61,7 +61,7 @@ class FALDC_Admin {
 		foreach ( array( 'issuer_lines', 'claim' ) as $key ) {
 			$out[ $key ] = isset( $in[ $key ] ) ? sanitize_textarea_field( $in[ $key ] ) : '';
 		}
-		foreach ( array( 'issuer_logo_dark', 'issuer_logo_light' ) as $key ) {
+		foreach ( array( 'issuer_logo_dark', 'issuer_logo_light', 'responsible_signature' ) as $key ) {
 			$out[ $key ] = isset( $in[ $key ] ) ? absint( $in[ $key ] ) : 0;
 		}
 		foreach ( array( 'color_primary', 'color_accent' ) as $key ) {
@@ -124,6 +124,9 @@ class FALDC_Admin {
 					<tr><th><label for="faldc_rname"><?php esc_html_e( 'Training manager (signature)', 'fa-ld-certificates' ); ?></label></th>
 						<td><input type="text" class="regular-text" id="faldc_rname" name="<?php echo esc_attr( $f( 'responsible_name' ) ); ?>" value="<?php echo esc_attr( $s['responsible_name'] ); ?>">
 							<input type="text" class="regular-text" name="<?php echo esc_attr( $f( 'responsible_role' ) ); ?>" value="<?php echo esc_attr( $s['responsible_role'] ); ?>"></td></tr>
+					<tr><th><?php esc_html_e( 'Training manager signature (image)', 'fa-ld-certificates' ); ?></th>
+						<td><?php FALDC_Fields::media_field( $f( 'responsible_signature' ), $s['responsible_signature'] ); ?>
+							<p class="description"><?php esc_html_e( 'Transparent PNG, printed above the signature line on every certificate.', 'fa-ld-certificates' ); ?></p></td></tr>
 					<tr><th><label for="faldc_place"><?php esc_html_e( 'Default place of issue', 'fa-ld-certificates' ); ?></label></th>
 						<td><input type="text" class="regular-text" id="faldc_place" name="<?php echo esc_attr( $f( 'default_place' ) ); ?>" value="<?php echo esc_attr( $s['default_place'] ); ?>">
 							<p class="description"><?php esc_html_e( 'Used when the student’s organisation has no place of issue.', 'fa-ld-certificates' ); ?></p></td></tr>

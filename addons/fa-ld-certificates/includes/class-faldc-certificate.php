@@ -196,6 +196,7 @@ class FALDC_Certificate {
 			'logo'          => faldc_attachment_path( $group['logo'] ),
 			'employer_name' => $group['employer_name'],
 			'employer_role' => $group['employer_role'],
+			'employer_sign' => faldc_attachment_path( $group['employer_signature'] ),
 		);
 		$data['issue_place'] = '' !== $group['place'] ? $group['place'] : (string) faldc_setting( 'default_place' );
 
@@ -230,6 +231,7 @@ class FALDC_Certificate {
 			'responsible'  => array(
 				'name' => $s['responsible_name'],
 				'role' => $s['responsible_role'],
+				'sign' => faldc_attachment_path( $s['responsible_signature'] ),
 			),
 			'issuer'       => array(
 				'name'       => $s['issuer_name'],
@@ -267,6 +269,7 @@ class FALDC_Certificate {
 			'logo'          => '',
 			'employer_name' => 'Nome Cognome',
 			'employer_role' => __( 'The employer', 'fa-ld-certificates' ),
+			'employer_sign' => '',
 		);
 		return apply_filters( 'faldc_certificate_sample_data', $data, $course_id );
 	}
