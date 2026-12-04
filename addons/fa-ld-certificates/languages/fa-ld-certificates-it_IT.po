@@ -1,0 +1,377 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: FA Certificates for LearnDash 1.0.0\n"
+"Language: it_IT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%s hours"
+msgstr "%s ore"
+
+msgid "A line starting with # opens a section (# Name | note). Other lines are topics; \"Label: text\" shows the label in bold. Leave empty for a one-page certificate."
+msgstr "Una riga che inizia con # apre una sezione (# Nome | nota). Le altre righe sono argomenti; con \"Etichetta: testo\" l'etichetta va in grassetto. Lascia vuoto per un attestato di una sola pagina."
+
+msgid "ATECO code"
+msgstr "Codice ATECO"
+
+msgid "ATECO code %s"
+msgstr "Codice ATECO %s"
+
+msgid "Address"
+msgstr "Indirizzo"
+
+msgid "Address and contacts"
+msgstr "Indirizzo e contatti"
+
+msgid "Annex to the certificate"
+msgstr "Allegato all’attestato"
+
+msgid "Assign the protocol when a student completes the course"
+msgstr "Assegna il protocollo quando lo studente completa il corso"
+
+msgid "Automatic (from the student’s groups)"
+msgstr "Automatico (dai gruppi dello studente)"
+
+msgid "Automation"
+msgstr "Automazione"
+
+msgid "Awarded to"
+msgstr "Conferito a"
+
+msgid "Certificate"
+msgstr "Attestato"
+
+msgid "Certificate (FA Certificates)"
+msgstr "Attestato (FA Certificates)"
+
+msgid "Certificate details"
+msgstr "Dati per l’attestato"
+
+msgid "Certificate of attendance"
+msgstr "Attestato di frequenza"
+
+msgid "Certificate protocols"
+msgstr "Protocolli attestati"
+
+msgid "Certificates are not enabled for this course."
+msgstr "Gli attestati non sono attivi per questo corso."
+
+msgid "Choose image"
+msgstr "Scegli immagine"
+
+msgid "Claim"
+msgstr "Claim"
+
+msgid "Colours"
+msgstr "Colori"
+
+msgid "Course"
+msgstr "Corso"
+
+msgid "Course delivered for"
+msgstr "Corso erogato per"
+
+msgid "Course modules"
+msgstr "Parti del corso"
+
+msgid "Course title on the certificate"
+msgstr "Titolo del corso sull’attestato"
+
+msgid "Course…"
+msgstr "Corso…"
+
+msgid "Date of birth"
+msgstr "Data di nascita"
+
+msgid "Dates"
+msgstr "Date di svolgimento"
+
+msgid "Default course code"
+msgstr "Codice corso predefinito"
+
+msgid "Default place of issue"
+msgstr "Luogo di rilascio predefinito"
+
+msgid "Delete"
+msgstr "Elimina"
+
+msgid "Delete this protocol? The number will not be reused unless it is the last one of its series."
+msgstr "Eliminare questo protocollo? Il numero non verrà riutilizzato, a meno che non sia l’ultimo della sua serie."
+
+msgid "Delivery"
+msgstr "Modalità di erogazione"
+
+msgid "Digits of {NNN}"
+msgstr "Cifre di {NNN}"
+
+msgid "Download certificate"
+msgstr "Scarica attestato"
+
+msgid "Duration"
+msgstr "Durata"
+
+msgid "Edit"
+msgstr "Modifica"
+
+msgid "Employer (signature)"
+msgstr "Datore di lavoro (firma)"
+
+msgid "Export CSV"
+msgstr "Esporta CSV"
+
+msgid "Eyebrow"
+msgstr "Occhiello"
+
+msgid "FA Certificates"
+msgstr "FA Attestati"
+
+msgid "FA Certificates for LearnDash"
+msgstr "FA Attestati per LearnDash"
+
+msgid "FA Certificates for LearnDash needs: %s."
+msgstr "FA Attestati per LearnDash richiede: %s."
+
+msgid "FA Certificates settings"
+msgstr "Impostazioni FA Attestati"
+
+msgid "Final learning assessment: passed"
+msgstr "Verifica finale dell’apprendimento: superata"
+
+msgid "Footer note"
+msgstr "Nota a piè di pagina"
+
+msgid "Format"
+msgstr "Formato"
+
+msgid "Generate"
+msgstr "Genera"
+
+msgid "Generate a protocol"
+msgstr "Genera un protocollo"
+
+msgid "Groups marked ✓ are the student’s groups."
+msgstr "I gruppi con ✓ sono quelli dello studente."
+
+msgid "Issue FA certificates and protocol numbers for this course"
+msgstr "Rilascia attestati FA e numeri di protocollo per questo corso"
+
+msgid "Issued"
+msgstr "Rilasciato"
+
+msgid "Issued at the end of the course"
+msgstr "Rilasciato al termine del corso di"
+
+msgid "Issuer"
+msgstr "Ente formatore"
+
+msgid "Keep this document for any inspection by the supervisory authorities."
+msgstr "Conservare per eventuali verifiche degli organi di vigilanza."
+
+msgid "LearnDash shows its certificate link only when a LearnDash certificate is assigned to the course. You can always use the shortcode [fa_certificate_link]."
+msgstr "LearnDash mostra il link all’attestato solo se al corso è assegnato un certificato LearnDash. Puoi sempre usare lo shortcode [fa_certificate_link]."
+
+msgid "Leave empty to use the course title."
+msgstr "Lascia vuoto per usare il titolo del corso."
+
+msgid "Legal reference"
+msgstr "Riferimento normativo"
+
+msgid "Logo"
+msgstr "Logo"
+
+msgid "Logo for the dark panel (white)"
+msgstr "Logo per la fascia scura (bianco)"
+
+msgid "Module"
+msgstr "Modulo"
+
+msgid "Name"
+msgstr "Nome"
+
+msgid "No protocols yet."
+msgstr "Nessun protocollo."
+
+msgid "Note"
+msgstr "Nota"
+
+msgid "One line per row."
+msgstr "Una riga per voce."
+
+msgid "One line per row; the last line uses the light accent colour."
+msgstr "Una riga per voce; l’ultima usa il colore d’accento chiaro."
+
+msgid "One module per line: name | dates | hours | delivery. The total is calculated automatically."
+msgstr "Una parte per riga: nome | date | ore | modalità. Il totale si calcola da solo."
+
+msgid "Organisation"
+msgstr "Ente"
+
+msgid "Organisation for certificates"
+msgstr "Ente per gli attestati"
+
+msgid "Organisation name"
+msgstr "Nome dell’ente"
+
+msgid "Organisation on certificates"
+msgstr "Ente sugli attestati"
+
+msgid "Outcome"
+msgstr "Esito"
+
+msgid "Page %1$d/%2$d"
+msgstr "Pag. %1$d/%2$d"
+
+msgid "Place of birth"
+msgstr "Luogo di nascita"
+
+msgid "Place of issue"
+msgstr "Luogo di rilascio"
+
+msgid "Preview certificate (sample data)"
+msgstr "Anteprima attestato (dati di esempio)"
+
+msgid "Prot. no."
+msgstr "Prot. n."
+
+msgid "Prot. no. %s"
+msgstr "Prot. n. %s"
+
+msgid "Protocol"
+msgstr "Protocollo"
+
+msgid "Protocol %s generated."
+msgstr "Protocollo %s generato."
+
+msgid "Protocol (empty = next number)"
+msgstr "Protocollo (vuoto = prossimo numero)"
+
+msgid "Protocol code"
+msgstr "Codice protocollo"
+
+msgid "Protocol deleted."
+msgstr "Protocollo eliminato."
+
+msgid "Protocol numbers"
+msgstr "Numeri di protocollo"
+
+msgid "Protocol saved."
+msgstr "Protocollo salvato."
+
+msgid "Protocol, name or email"
+msgstr "Protocollo, nome o email"
+
+msgid "Protocols"
+msgstr "Protocolli"
+
+msgid "Remove"
+msgstr "Rimuovi"
+
+msgid "Replace the LearnDash certificate link with the FA certificate"
+msgstr "Sostituisci il link all’attestato di LearnDash con l’attestato FA"
+
+msgid "Replaces {CODE} in the protocol format. Each code has its own numbering."
+msgstr "Sostituisce {CODE} nel formato del protocollo. Ogni codice ha la sua numerazione."
+
+msgid "Sample organisation"
+msgstr "Ente di esempio"
+
+msgid "Save"
+msgstr "Salva"
+
+msgid "Search"
+msgstr "Cerca"
+
+msgid "Student"
+msgstr "Studente"
+
+msgid "Student ID, username or email"
+msgstr "ID, username o email dello studente"
+
+msgid "Student or course not found."
+msgstr "Studente o corso non trovato."
+
+msgid "Students in this group get these organisation details on their certificates."
+msgstr "Gli studenti di questo gruppo avranno questi dati dell’ente sui loro attestati."
+
+msgid "Subtitle"
+msgstr "Sottotitolo"
+
+msgid "Syllabus"
+msgstr "Programma didattico"
+
+msgid "Syllabus (page 2)"
+msgstr "Programma didattico (pagina 2)"
+
+msgid "Texts"
+msgstr "Testi"
+
+msgid "The course has not been completed yet."
+msgstr "Il corso non è ancora stato completato."
+
+msgid "The employer"
+msgstr "Il datore di lavoro"
+
+msgid "The protocol cannot be empty."
+msgstr "Il protocollo non può essere vuoto."
+
+msgid "The protocol could not be saved. It may already be in use."
+msgstr "Impossibile salvare il protocollo: potrebbe essere già in uso."
+
+msgid "This student already has protocol %s for this course."
+msgstr "Questo studente ha già il protocollo %s per questo corso."
+
+msgid "Title"
+msgstr "Titolo"
+
+msgid "Tokens: {YYYY} year, {YY} short year, {CODE} course code, {NNN} padded number, {N} number. Example: {YYYY}SL-{CODE}-{NNN} gives 2026SL-LAV-052. Numbering restarts for every different prefix, so with {YYYY} it restarts every year."
+msgstr "Segnaposto: {YYYY} anno, {YY} anno breve, {CODE} codice corso, {NNN} numero con zeri, {N} numero. Esempio: {YYYY}SL-{CODE}-{NNN} dà 2026SL-LAV-052. La numerazione riparte per ogni prefisso diverso, quindi con {YYYY} riparte ogni anno."
+
+msgid "Topics covered during the course, %s."
+msgstr "Argomenti trattati durante il corso, %s."
+
+msgid "Total duration"
+msgstr "Durata complessiva"
+
+msgid "Training manager (signature)"
+msgstr "Responsabile del progetto formativo (firma)"
+
+msgid "Training project manager"
+msgstr "Il responsabile del progetto formativo"
+
+msgid "Training · Health and safety at work"
+msgstr "Formazione · Sicurezza sul lavoro"
+
+msgid "Used when the student’s organisation has no place of issue."
+msgstr "Usato quando l’ente dello studente non ha un luogo di rilascio."
+
+msgid "You are not allowed to view this certificate."
+msgstr "Non hai i permessi per vedere questo attestato."
+
+msgid "accent"
+msgstr "accento"
+
+msgid "born in"
+msgstr "nato/a a"
+
+msgid "on"
+msgstr "il"
+
+msgid "primary"
+msgstr "primario"
+
+msgid "with final learning assessment"
+msgstr "con verifica finale dell’apprendimento"
+
+msgid "Training manager signature (image)"
+msgstr "Firma del responsabile (immagine)"
+
+msgid "Transparent PNG, printed above the signature line on every certificate."
+msgstr "PNG trasparente, stampato sopra la linea della firma su ogni attestato."
+
+msgid "Name and caption of the second signature (e.g. \"The employer\"). Leave the name empty to print only your signature."
+msgstr "Nome e dicitura della seconda firma (es. \"Il datore di lavoro\"). Lascia vuoto il nome per stampare solo la vostra firma."
+
+msgid "Employer signature (image)"
+msgstr "Firma del datore di lavoro (immagine)"

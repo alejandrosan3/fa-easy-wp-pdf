@@ -111,7 +111,9 @@ function faeasypdf_output_pdf( $query ) {
 
   if( $pdf ) {
 
-	  require_once  realpath(__DIR__ . '/..') . '/vendor/autoload.php';
+	  if ( ! faeasypdf_load_mpdf() ) {
+		  wp_die( esc_html__( 'mPDF library not found. Run composer install in the plugin folder.', 'faeasypdf' ) );
+	  }
 
       // page orientation
       $faeasypdf_page_orientation = get_option( 'faeasypdf_page_orientation', '' );

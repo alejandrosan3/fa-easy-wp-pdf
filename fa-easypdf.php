@@ -1,13 +1,13 @@
 <?php
 /*
  * Plugin Name: Easy WP To PDF
- * Version: 2.0.0
+ * Version: 3.0.0
  * Plugin URI: https://franticape.com/plugins/faeasypdf
  * Description: WordPress to PDF made easy.
  * Author: Frantic Ape
  * Author URI: https://franticape.com
  * Requires at least: 5.0
- * Tested up to: 6.3.1
+ * Tested up to: 6.8
  * License: MIT
  * Text Domain: FA Easy pdf
  * Domain Path: /languages/
@@ -51,7 +51,7 @@ if ( ! class_exists( 'FAEASYPDF' ) ) {
 		private function setup_constants() {
 
 			if ( ! defined( 'FAEASYPDF_VERSION' ) ) {
-				define( 'FAEASYPDF_VERSION', '2.0.0' );
+				define( 'FAEASYPDF_VERSION', '3.0.0' );
 			}
 			if ( ! defined( 'FAEASYPDF_PLUGIN_DIR' ) ) {
 				define( 'FAEASYPDF_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
@@ -79,6 +79,9 @@ if ( ! class_exists( 'FAEASYPDF' ) ) {
 				require_once FAEASYPDF_PLUGIN_DIR . 'includes/faeasypdf-metaboxes.php';
 
 			}
+
+			// pdf engine (public api, used by add-ons)
+			require_once FAEASYPDF_PLUGIN_DIR . 'includes/faeasypdf-engine.php';
 
 			// load css / js
 			require_once FAEASYPDF_PLUGIN_DIR . 'includes/faeasypdf-load-js-css.php';
@@ -123,7 +126,21 @@ function faeasypdf() {
 		);
 	} else {
 
-		return faeasypdf::instance();
+		$instance = faeasypdf::instance();
+
+		/**
+		 * Fires when Easy WP To PDF is loaded and its PDF engine is available.
+		 * Add-ons should hook here.
+		 *
+		 * @since 3.0.0
+		 */
+		if ( ! did_action( 'faeasypdf_loaded' ) ) {
+			add_action( 'plugins_loaded', function () {
+				do_action( 'faeasypdf_loaded' );
+			}, 5 );
+		}
+
+		return $instance;
 	}
 }
 
